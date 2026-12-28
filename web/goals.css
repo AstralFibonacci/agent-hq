@@ -1,0 +1,735 @@
+/* Goals page */
+.gh.pri {
+  background: #f5f7fb;
+  color: #10141d;
+}
+#v-goals {
+  container-type: inline-size;
+}
+.ghero {
+  grid-column: span 12;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 20px 28px;
+  align-items: center;
+  padding: 22px 30px;
+}
+.ghero .av {
+  width: 92px;
+  height: 92px;
+}
+.ghero h1 {
+  font-size: clamp(27px, 2.9vw, 42px);
+  line-height: 1.06;
+  font-weight: 700;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  margin: 4px 0 0;
+  text-wrap: balance;
+}
+.ghero p {
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink2);
+  margin: 7px 0 6px;
+}
+.ghop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 0 13px 0 9px;
+  margin-left: -10px;
+  border-radius: 16px;
+  color: var(--ink2);
+  max-width: 100%;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.ghop:hover {
+  background: var(--fill2);
+  color: var(--ink);
+}
+.ghop svg {
+  width: 16px;
+  height: 16px;
+}
+.ghop small {
+  font-size: 13px;
+  color: var(--ink3);
+  white-space: nowrap;
+}
+.ghop b {
+  font-weight: 560;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gc {
+  grid-column: span var(--sp, 3);
+  gap: 13px;
+  padding: 18px 18px 16px;
+}
+.gc h3:not(.s) {
+  font-size: 19px;
+  line-height: 1.2;
+  font-weight: 660;
+  font-stretch: 108%;
+  letter-spacing: -0.018em;
+  min-height: 46px;
+  text-wrap: balance;
+}
+.gown {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 14px;
+  width: 100%;
+}
+.gown .av {
+  width: 34px;
+  height: 34px;
+}
+.gown b {
+  display: block;
+  font-weight: 580;
+  line-height: 1.25;
+}
+.gown small {
+  font-size: 12.5px;
+  color: var(--ink3);
+}
+.gown:hover b {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gbar {
+  height: 7px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.17);
+  overflow: hidden;
+}
+.gbar i {
+  display: block;
+  height: 100%;
+  width: var(--w);
+  border-radius: 7px;
+  background: var(--c);
+}
+.gnum {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 7px;
+  font-weight: 560;
+}
+.gnum span:last-child {
+  color: var(--ink2);
+  font-weight: 450;
+}
+.gj {
+  color: var(--ink);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+.gj small,
+.gteam small {
+  display: block;
+  color: var(--ink3);
+  font-size: 12.5px;
+  margin-bottom: 2px;
+}
+.gc dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 12px;
+  padding-top: 11px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.35;
+}
+.gteam {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 32px;
+}
+.gteam small {
+  margin: 0;
+  white-space: nowrap;
+}
+.gteam span {
+  display: flex;
+  gap: 3px;
+}
+.gteam button {
+  border-radius: 50%;
+  padding: 2px;
+}
+.gteam button:hover {
+  background: var(--fill2);
+}
+.gteam .av {
+  width: 26px;
+  height: 26px;
+}
+.gc .acts {
+  gap: 6px;
+}
+.gc .gh.sm {
+  padding: 0 11px;
+}
+.gstep {
+  grid-column: span 12;
+}
+.gsteps {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  height: 196px;
+  margin-top: 12px;
+}
+.gsteps div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  height: 100%;
+  min-width: 0;
+  gap: 5px;
+}
+.gsteps b {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.gsteps .k b,
+.gsteps div:hover b {
+  opacity: 1;
+}
+.gsteps i {
+  width: min(28px, 64%);
+  height: var(--h);
+  flex: none;
+  border-radius: 5px 5px 0 0;
+  background: rgba(223, 230, 245, 0.5);
+  transition: background 0.2s;
+}
+.gsteps .k i {
+  background: #dfe6f5;
+}
+.gsteps .n i {
+  background: var(--c);
+}
+.gsteps div:hover i {
+  background: #fff;
+}
+.gsteps span {
+  font-size: 12px;
+  color: var(--ink3);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  width: 100%;
+  text-align: center;
+  padding-top: 6px;
+  margin-top: -5px;
+}
+.gul {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+.gul li {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+.gul li:first-child {
+  border: 0;
+}
+.gdo {
+  margin-top: 8px;
+}
+.gdo > div {
+  display: flex;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.gdo > div:first-child {
+  border: 0;
+}
+.gdo button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink2);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.gdo button:hover {
+  color: var(--ink);
+}
+.gdo .av {
+  width: 22px;
+  height: 22px;
+}
+.gval {
+  padding: 0;
+  margin: 8px 0 0;
+  list-style: none;
+  counter-reset: v;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 32px;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(4, auto);
+}
+.gval li {
+  counter-increment: v;
+  display: grid;
+  align-content: start;
+  grid-template-columns: 24px 1fr;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.42;
+}
+.gval li:nth-child(4n + 1) {
+  border: 0;
+}
+.gval li:before {
+  content: counter(v);
+  color: var(--ink3);
+  font-weight: 600;
+  grid-row: span 2;
+}
+.gval b {
+  font-size: 15px;
+  font-weight: 620;
+}
+.gval span {
+  color: var(--ink2);
+}
+#v-goals .gj {
+  font-size: 14px;
+}
+.gh1 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gstp {
+  display: flex;
+  gap: 4px;
+}
+.gstp button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--fill2);
+  display: grid;
+  place-items: center;
+}
+.gstp button:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+.gstp button:disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+.ghero .tx {
+  min-width: 0;
+}
+.ghero .tx p {
+  max-width: 78ch;
+  text-wrap: pretty;
+}
+.gedit {
+  align-self: start;
+}
+.gst {
+  padding: 9px 12px;
+  border-radius: 13px;
+  background: rgba(0, 0, 0, 0.26);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.gc.off .gown,
+.gc.off h3,
+.gc.off .gbar,
+.gc.off .gnum,
+.gc.off .gj,
+.gc.off dl,
+.gc.off .gteam {
+  opacity: 0.5;
+}
+.gpan {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  margin-top: auto;
+}
+.gpan > b {
+  font-size: 14.5px;
+  font-weight: 620;
+}
+.gpan p {
+  color: var(--ink2);
+  font-size: 13.5px;
+  line-height: 1.42;
+}
+.gpan label {
+  display: grid;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--ink2);
+}
+.gpan input,
+.gpan textarea {
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: rgba(0, 0, 0, 0.28);
+  border: 0;
+  border-radius: 12px;
+  padding: 9px 12px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+  outline: 0;
+  resize: vertical;
+  width: 100%;
+}
+.gpan input:focus,
+.gpan textarea:focus {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.6);
+}
+.gpan textarea::placeholder {
+  color: var(--ink3);
+  opacity: 1;
+}
+.gh.pri {
+  background: #f5f7fb;
+  color: #10141d;
+  font-weight: 640;
+}
+.gh.pri:hover {
+  background: #fff;
+}
+.gved {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  gap: 14px;
+  max-width: 860px;
+}
+.gved label {
+  font-size: 13.5px;
+}
+.gtab {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0 4px -6px;
+}
+.gtab button {
+  height: 32px;
+  padding: 0 13px;
+  border-radius: 16px;
+  color: var(--ink2);
+  font-weight: 560;
+}
+.gtab button:hover {
+  color: var(--ink);
+}
+.gtab button[aria-pressed="true"] {
+  background: rgba(255, 255, 255, 0.17);
+  color: var(--ink);
+}
+.gref {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px 28px;
+  margin-top: 10px;
+}
+.c7 .gref {
+  grid-template-columns: 1fr 1fr;
+}
+.gref .gul {
+  margin-top: 4px;
+}
+.gref .gul li {
+  font-size: 14px;
+  padding: 9px 0;
+}
+.gday {
+  margin-top: 16px;
+}
+.gday + .gdo {
+  margin-top: 2px;
+}
+.gdo > div > button {
+  flex: none;
+  border-radius: 50%;
+  margin: 0 !important;
+}
+.gdo > div > button .av {
+  width: 26px;
+  height: 26px;
+}
+.gline {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--ink);
+}
+.c12 {
+  grid-column: span 12;
+}
+.gr {
+  color: inherit;
+}
+.gc:not(.all) .gr {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gmore {
+  align-self: start;
+  font-size: 13px;
+  font-weight: 560;
+  color: var(--ink2);
+  min-height: 26px;
+}
+.gmore:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gteam em {
+  font-style: normal;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink2);
+  align-self: center;
+  padding: 0 4px 0 6px;
+}
+.bento.op .gc {
+  align-self: start;
+}
+.gsix {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  counter-reset: v;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px 24px;
+}
+.gsix li {
+  counter-increment: v;
+  line-height: 1.42;
+  padding-top: 12px;
+  border-top: 2px solid rgba(255, 255, 255, 0.34);
+  text-wrap: pretty;
+}
+.gsix li:before {
+  content: counter(v);
+  display: block;
+  color: var(--ink3);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.gsix b {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 620;
+  margin-bottom: 3px;
+}
+.gsix span {
+  color: var(--ink2);
+}
+.gpods {
+  display: grid;
+  margin-top: 8px;
+}
+.gpods > div {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(220px, 1.5fr) minmax(200px, auto);
+  gap: 8px 28px;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.gpods > div:first-child {
+  border: 0;
+}
+.gpn b {
+  display: block;
+  font-size: 16px;
+  font-weight: 640;
+  font-stretch: 106%;
+}
+.gpn small {
+  color: var(--ink3);
+  font-size: 12.5px;
+  line-height: 1.35;
+  display: block;
+}
+.gpg > span {
+  font-weight: 560;
+  line-height: 1.35;
+  display: block;
+  margin-bottom: 7px;
+}
+.gpg small {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  margin-top: 5px;
+  color: var(--ink2);
+}
+.gpg small b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.gpg em {
+  font-style: normal;
+}
+.gpods .gteam {
+  margin: 0;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+.gpods .gteam span {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.gof {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.26);
+  line-height: 1.38;
+}
+.gof small {
+  display: block;
+  color: var(--ink3);
+  font-size: 12.5px;
+  margin-bottom: 2px;
+}
+.gof b {
+  display: block;
+  font-weight: 600;
+  font-size: 14.5px;
+}
+.gof span {
+  color: var(--ink2);
+  font-size: 13px;
+}
+button.gof:hover {
+  background: rgba(0, 0, 0, 0.38);
+}
+@container (max-width:1080px) {
+  .gc {
+    grid-column: span 6;
+  }
+  .gc h3:not(.s) {
+    min-height: 0;
+  }
+  #v-goals .c5,
+  #v-goals .c7 {
+    grid-column: span 12;
+  }
+  .gref,
+  .c7 .gref {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gsix {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 820px) {
+  .gpods > div {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .gpods .gteam {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .gpods .gteam span {
+    justify-content: flex-start;
+  }
+  .ghero {
+    grid-template-columns: auto 1fr;
+    padding: 18px;
+    gap: 14px;
+  }
+  .ghero .av {
+    width: 52px;
+    height: 52px;
+    align-self: start;
+  }
+  .ghero h1 {
+    font-size: 25px;
+  }
+  .ghero p {
+    font-size: 15px;
+  }
+  .ghop b {
+    white-space: normal;
+    text-align: left;
+  }
+  .ghop {
+    padding: 6px 12px 6px 9px;
+  }
+  .ghop small,
+  .ghop svg {
+    align-self: start;
+    margin-top: 1px;
+  }
+  .gval {
+    grid-template-columns: 1fr;
+    grid-auto-flow: row;
+    grid-template-rows: none;
+  }
+  .gval li:nth-child(4n + 1) {
+    border-top: 1px solid var(--line);
+  }
+  .gval li:first-child {
+    border: 0 !important;
+  }
+  .gsteps span {
+    font-size: 11px;
+  }
+  .gsteps b {
+    font-size: 11.5px;
+  }
+  .gsteps div:not(.k) span {
+    color: transparent;
+  }
+  .gref,
+  .c7 .gref,
+  .gsix {
+    grid-template-columns: 1fr;
+  }
+  .gsix {
+    gap: 12px;
+  }
+  .gedit {
+    grid-column: 1/-1;
+    justify-self: start;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "agent-hq",
+  "version": "0.1.0",
+  "description": "One screen for every AI agent you run.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": { "agent-hq": "hq.mjs" },
+  "engines": { "node": ">=20.11" },
+  "scripts": { "start": "node hq.mjs", "demo": "node hq.mjs demo", "check": "node hq.mjs check", "test": "node --test scripts/app.test.mjs" }
+}
